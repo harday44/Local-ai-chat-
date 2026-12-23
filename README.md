@@ -21,8 +21,8 @@ Switch anytime from **Settings (⚙)** in the app:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/harday44/local-ai-chat.git
-cd local-ai-chat
+git clone https://github.com/harday44/Local-ai-chat-.git
+cd Local-ai-chat-
 ```
 
 ### 2. Install optional native window support
